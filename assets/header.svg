@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200">
+  <style>
+    .lf{animation:fall 9s linear infinite}
+    @keyframes fall{
+      0%{transform:translate(0,-20px) rotate(0deg);opacity:0}
+      10%{opacity:1} 90%{opacity:1}
+      100%{transform:translate(50px,220px) rotate(520deg);opacity:0}
+    }
+    .eye{animation:fl 2.4s ease-in-out infinite}
+    @keyframes fl{0%,100%{opacity:1}45%{opacity:.45}60%{opacity:.85}}
+  </style>
+  <rect width="680" height="200" rx="12" fill="#1a110a"/>
+
+  <!-- Feuilles qui tombent -->
+  <g transform="translate(40,0)"><path class="lf" style="animation-duration:9s;animation-delay:-1s" fill="#c2410c" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(120,0)"><path class="lf" style="animation-duration:11s;animation-delay:-6s" fill="#e8701a" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(200,0)"><path class="lf" style="animation-duration:8s;animation-delay:-3s" fill="#8b3a0f" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(260,0)"><path class="lf" style="animation-duration:12s;animation-delay:-9s" fill="#d97706" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(420,0)"><path class="lf" style="animation-duration:10s;animation-delay:-4s" fill="#a8320c" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(480,0)"><path class="lf" style="animation-duration:9.5s;animation-delay:-7s" fill="#e8701a" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(560,0)"><path class="lf" style="animation-duration:8.5s;animation-delay:-2s" fill="#c2410c" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+  <g transform="translate(620,0)"><path class="lf" style="animation-duration:11.5s;animation-delay:-5s" fill="#d97706" d="M0,-9 C6,-5 7,4 0,9 C-7,4 -6,-5 0,-9Z"/></g>
+
+  <!-- Crâne -->
+  <g transform="translate(340,62)">
+    <path fill="#efe3cf" d="M-26,0 A26,26 0 1,1 26,0 V10 Q26,16 20,18 V28 H-20 V18 Q-26,16 -26,10 Z"/>
+    <circle class="eye" cx="-10" cy="3" r="7" fill="#e8701a"/>
+    <circle class="eye" cx="10" cy="3" r="7" fill="#e8701a"/>
+    <path d="M0,11 L-4,18 H4 Z" fill="#1a110a"/>
+    <path d="M-10,21 V28 M0,21 V28 M10,21 V28" stroke="#1a110a" stroke-width="2" fill="none"/>
+  </g>
+
+  <text x="340" y="140" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace"
+        font-size="44" font-weight="bold" letter-spacing="4" fill="#e8701a">nadtum</text>
+  <text x="340" y="172" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace"
+        font-size="14" fill="#c9a27a">backend · sysadmin · minecraft</text>
+</svg>
