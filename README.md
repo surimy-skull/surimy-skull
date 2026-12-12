@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:ADRESSE_PROTON_SURIMY"><img src="https://img.shields.io/badge/Email-1a110a?style=for-the-badge&logo=protonmail&logoColor=e8701a" alt="Email"/></a>
-  <a href="LIEN_DISCORD"><img src="https://img.shields.io/badge/Discord-surimy-1a110a?style=for-the-badge&logo=discord&logoColor=e8701a" alt="Discord : surimy"/></a>
-  <a href="LIEN_BUILTBYBIT"><img src="https://img.shields.io/badge/BuiltByBit-surimy-1a110a?style=for-the-badge&logoColor=e8701a" alt="BuiltByBit : surimy"/></a>
+  <a href="mailto:surimy.skull@proton.me"><img src="https://img.shields.io/badge/surimy.skull@proton.me-1a110a?style=for-the-badge&logo=protonmail&logoColor=e8701a" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/surimy__skull-1a110a?style=for-the-badge&logo=discord&logoColor=e8701a" alt="Discord : surimy_skull"/>
 </p>
 
 <p align="center"><i>💀 Ouvert aux missions : plugins Paper/Velocity, infra de serveurs, réseaux Minecraft.</i></p>
@@ -26,9 +25,9 @@
 
 | Projet | Ce que c'est | Stack |
 |---|---|---|
-| [**NOM_PROJET_1**](LIEN) | Une ligne : le problème résolu | Paper · Kotlin |
-| [**NOM_PROJET_2**](LIEN) | Une ligne : ex. réseau Velocity déployé sur k8s | Velocity · Helm |
-| [**NOM_PROJET_3**](LIEN) | Une ligne | Java · PostgreSQL |
+| Une ligne : le problème résolu | Paper · Kotlin |
+| Une ligne : ex. réseau Velocity déployé sur k8s | Velocity · Helm |
+| Une ligne | Java · PostgreSQL |
 
 ## ⚙️ Arsenal
 
