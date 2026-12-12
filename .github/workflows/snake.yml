@@ -1,0 +1,32 @@
+name: Serpent des contributions
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"   # toutes les 12 h
+  workflow_dispatch:          # bouton « Run workflow » pour le lancer à la main
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Générer le serpent (palette automne)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#e8701a&color_dots=#2a1a10,#5c2e0e,#8b3a0f,#c2410c,#e8701a
+            dist/snake-light.svg?color_snake=#8b3a0f&color_dots=#efe3cf,#f2c48d,#e8963f,#c2410c,#8b3a0f
+
+      - name: Publier sur la branche output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
