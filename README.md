@@ -11,23 +11,21 @@
   <img src="https://img.shields.io/badge/surimy__skull-1a110a?style=for-the-badge&logo=discord&logoColor=e8701a" alt="Discord : surimy_skull"/>
 </p>
 
-<p align="center"><i>💀 Ouvert aux missions : plugins Paper/Velocity, infra de serveurs, réseaux Minecraft.</i></p>
+<p align="center"><i>💀 Développeur back-end et DevOps. Ouvert aux missions et aux opportunités : plugins Paper/Velocity, infrastructure de serveurs, réseaux Minecraft.</i></p>
 
 ---
 
 ## 💀 Qui rôde ici
 
-- 🍂 **Dev backend** : Java/Kotlin, Laravel, Next.js
-- 🕯️ **Admin système** : Linux, Docker, Kubernetes, Proxmox, et tout ce qui doit tourner 24h/24
-- ⛏️ Je gravite autour de l'**univers Minecraft** : serveurs, plugins, infrastructures complètes
+- 🕯️ **Infrastructure** : Linux, Docker, Kubernetes, Proxmox, et tout ce qui doit tourner 24h/24
+- 🍂 **Back-end** : Java, PHP (Laravel), TypeScript
+- ⛏️ **Minecraft** : plugins, serveurs et infrastructures complètes
 
-## 🪦 Projets
+## 🪦 Ce que je peux prendre en main
 
-| Projet | Ce que c'est | Stack |
-|---|---|---|
-| Une ligne : le problème résolu | Paper · Kotlin |
-| Une ligne : ex. réseau Velocity déployé sur k8s | Velocity · Helm |
-| Une ligne | Java · PostgreSQL |
+- **Plugins** : développement Paper et Velocity sur mesure
+- **Infrastructure** : installation, conteneurisation et déploiement de serveurs
+- **Outils web** : interfaces et API autour d'un serveur ou d'un réseau
 
 ## ⚙️ Arsenal
 
@@ -40,7 +38,7 @@
   </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=java,kotlin&theme=dark" alt="Java, Kotlin"/></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=php,laravel,nextjs&theme=dark" alt="PHP, Laravel, Next.js"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=php,laravel,ts,nextjs&theme=dark" alt="PHP, Laravel, TypeScript, Next.js"/></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="PostgreSQL, MySQL, Redis"/></td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes&theme=dark" alt="Linux, Docker, Kubernetes"/><br>
@@ -66,10 +64,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/surimy-skull/surimy-skull/output/snake-light.svg" />
     <img alt="Un serpent qui dévore la grille de contributions" src="https://raw.githubusercontent.com/surimy-skull/surimy-skull/output/snake-dark.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=surimy-skull&hide_border=true&background=1a110a&ring=c2410c&fire=e8701a&currStreakNum=efe3cf&sideNums=efe3cf&currStreakLabel=e8701a&sideLabels=e8701a&dates=a8865f&stroke=5c2e0e" alt="Statistiques de contribution"/>
 </p>
 
 <p align="center"><sub>🦴 Surimy, le squelette qu'on invoque quand le serveur tombe.</sub></p>
